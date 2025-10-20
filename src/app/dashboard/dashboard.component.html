@@ -1,0 +1,27 @@
+<div class="dashboard">
+  <header class="dash-header">
+    <h1>Admin Dashboard</h1>
+    <p class="sub">Overview and quick actions</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <div class="card-title">Total Users</div>
+      <div class="card-value">{{ total }}</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Admins</div>
+      <div class="card-value">{{ admins }}</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Regular Users</div>
+      <div class="card-value">{{ regular }}</div>
+    </div>
+  </section>
+
+  <section class="quick-actions">
+    <a routerLink="/users" class="btn primary">Manage Users</a>
+    <a routerLink="/users/add" class="btn outline">Add User</a>
+  </section>
+
+</div>

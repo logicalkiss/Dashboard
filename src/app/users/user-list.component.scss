@@ -1,0 +1,76 @@
+
+.user-list {
+	max-width: 800px;
+	margin: 2rem auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+	padding: 2rem 2.5rem;
+}
+
+h2 {
+	text-align: center;
+	color: #3f51b5;
+	margin-bottom: 1.5rem;
+	font-weight: 600;
+}
+
+table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	background: #fafbfc;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 2px 8px rgba(63,81,181,0.04);
+}
+
+th, td {
+	padding: 0.75rem 1rem;
+	text-align: left;
+}
+
+th {
+	background: #f0f4ff;
+	color: #3f51b5;
+	font-weight: 500;
+	border-bottom: 2px solid #e3e8f0;
+}
+
+tr {
+	transition: background 0.2s;
+}
+
+tr:hover {
+	background: #f5f7fa;
+}
+
+td {
+	border-bottom: 1px solid #e3e8f0;
+}
+
+button {
+	margin-right: 0.5rem;
+	padding: 0.4rem 1.1rem;
+	border: none;
+	border-radius: 6px;
+	background: #3f51b5;
+	color: #fff;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.2s, box-shadow 0.2s;
+	box-shadow: 0 2px 6px rgba(63,81,181,0.08);
+}
+
+button:hover {
+	background: #283593;
+}
+
+button:last-child {
+	background: #e53935;
+}
+
+button:last-child:hover {
+	background: #b71c1c;
+}
+

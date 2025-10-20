@@ -1,0 +1,16 @@
+<div class="user-form">
+  <h2>{{ isEdit ? 'Edit User' : 'Add User' }}</h2>
+  <form (ngSubmit)="saveUser()">
+    <label>Name:
+      <input [(ngModel)]="user.name" name="name" required />
+    </label>
+    <label>Email:
+      <input [(ngModel)]="user.email" name="email" required />
+    </label>
+    <label>Role:
+      <input [(ngModel)]="user.role" name="role" required />
+    </label>
+    <button type="submit">Save</button>
+    <button type="button" (click)="router.navigate(['/users'])">Cancel</button>
+  </form>
+</div>
